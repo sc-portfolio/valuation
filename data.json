@@ -1,20 +1,20 @@
 {
  "prices": {
   "HMC.AX": {
-   "price": 3.52,
-   "prev": 3.51,
+   "price": 3.51,
+   "prev": 3.52,
    "currency": "AUD",
    "name": "HMC Capital Limited"
   },
   "DGT.AX": {
-   "price": 2.46,
-   "prev": 2.48,
+   "price": 2.54,
+   "prev": 2.46,
    "currency": "AUD",
    "name": "DigiCo Infrastructure REIT"
   },
   "TUA.AX": {
-   "price": 1.51,
-   "prev": 1.46,
+   "price": 1.545,
+   "prev": 1.51,
    "currency": "AUD",
    "name": "Tuas Limited"
   },
@@ -39,23 +39,23 @@
  },
  "fx": {
   "AUDAUD": 1.0,
-  "USDAUD": 1.5161,
-  "GBPAUD": 1.97608,
-  "EURAUD": 1.65051,
-  "HKDAUD": 0.19369,
-  "SGDAUD": 1.17323,
-  "JPYAUD": 0.009413
+  "USDAUD": 1.5166,
+  "GBPAUD": 1.97751,
+  "EURAUD": 1.65072,
+  "HKDAUD": 0.19372,
+  "SGDAUD": 1.17419,
+  "JPYAUD": 0.009421
  },
  "tiles": {
-  "AU": 26091180.0,
+  "AU": 26061320.0,
   "US": 0.0,
   "UK": 7720000.0,
   "EU": 1518400.0,
   "ASIA_AUD": 0.0,
-  "TOTAL_AUD": 43852651.46
+  "TOTAL_AUD": 43834150.26
  },
  "checked": {
-  "AU": "2026-12-09T17:22:28+11:00",
+  "AU": "2026-12-10T17:20:35+11:00",
   "US": "2026-12-10T09:13:08+11:00",
   "UK": "2026-12-10T06:52:24+11:00",
   "FR": "2026-12-10T06:52:24+11:00",
@@ -2050,22 +2050,22 @@
   },
   {
    "date": "2026-12-10",
-   "au": 26091180.0,
+   "au": 26061320.0,
    "us": 0.0,
    "uk": 7720000.0,
    "eu": 1518400.0,
    "asia_aud": 0.0,
-   "total_aud": 43852651.46,
+   "total_aud": 43834150.26,
    "fx": {
-    "USDAUD": 1.5161,
-    "GBPAUD": 1.97608,
-    "EURAUD": 1.65051,
-    "HKDAUD": 0.19369,
-    "SGDAUD": 1.17323,
-    "JPYAUD": 0.009413
+    "USDAUD": 1.5166,
+    "GBPAUD": 1.97751,
+    "EURAUD": 1.65072,
+    "HKDAUD": 0.19372,
+    "SGDAUD": 1.17419,
+    "JPYAUD": 0.009421
    }
   }
  ],
  "errors": [],
- "updated_at": "2026-12-10T09:13:08+11:00"
+ "updated_at": "2026-12-10T17:20:35+11:00"
 }
